@@ -72,12 +72,12 @@ export const PROFILE = {
   previousBadge: "ex-Uber",
   bio: {
     pt: [
-      "Voltei à CI&T como Principal Software Engineer. Na Uber, trabalhei no backend de Rider Growth para ajudar passageiros a fazer a primeira viagem. Liderei entregas do design doc à análise dos experimentos A/B e criei ferramentas internas e skills de IA usadas semanalmente pelo time e pela liderança.",
-      "Na minha primeira passagem pela CI&T, entreguei projetos para Google, Grupo Boticário, Bradesco e Mitsui e atuei como especialista em Design Systems e monorepos.",
+      "Na Uber, trabalhei no backend de Rider Growth para ajudar passageiros a fazer a primeira viagem. Liderei entregas do design doc à análise dos experimentos A/B e criei ferramentas internas e skills de IA usadas semanalmente pelo time e pela liderança.",
+      "Entreguei projetos para Google, Grupo Boticário, Bradesco e Mitsui e atuei como especialista em Design Systems e monorepos.",
     ],
     en: [
-      "I returned to CI&T as a Principal Software Engineer. At Uber, I worked on the Rider Growth backend to help riders get to their first trip. I took features from design docs through A/B testing and built internal tools and AI skills my team and leadership used every week.",
-      "During my first stint at CI&T, I delivered projects for Google, Grupo Boticário, Bradesco, and Mitsui and specialized in design systems and monorepos.",
+      "At Uber, I worked on the Rider Growth backend to help riders get to their first trip. I took features from design docs through A/B testing and built internal tools and AI skills my team and leadership used every week.",
+      "I delivered projects for Google, Grupo Boticário, Bradesco, and Mitsui and specialized in design systems and monorepos.",
     ],
   },
   clients: [
