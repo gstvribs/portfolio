@@ -73,11 +73,11 @@ export const PROFILE = {
   bio: {
     pt: [
       "Na Uber, trabalhei no backend de Trip Experience e Rider Growth, com foco na experiência da viagem e na primeira corrida de novos passageiros. Meu último time foi Rider Growth E2R & 3P Experiences, com trabalho em web, na conversão do Uber Eats para corridas e em plataformas parceiras como iFood e Grab.",
-      "Entreguei projetos relevantes para Google, Grupo Boticário, Bradesco e Mitsui, liderei times técnicos e atuei como especialista em Design Systems e monorepos.",
+      "Entreguei projetos relevantes para Google, Grupo Boticário, Bradesco e Mitsui, lidero times técnicos na CI&T, já liderei no Google e atuei como especialista em Design Systems e monorepos.",
     ],
     en: [
       "At Uber, I worked on the backend for Trip Experience and Rider Growth, improving the trip experience and helping new riders take their first trip. My last team was Rider Growth E2R & 3P Experiences, where I worked on web, Eats-to-Rides conversion, and partner platforms such as iFood and Grab.",
-      "I delivered relevant projects for Google, Grupo Boticário, Bradesco, and Mitsui, led technical teams, and specialized in design systems and monorepos.",
+      "I delivered relevant projects for Google, Grupo Boticário, Bradesco, and Mitsui. I lead technical teams at CI&T, have led teams at Google, and specialized in design systems and monorepos.",
     ],
   },
   clients: [
