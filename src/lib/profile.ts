@@ -171,11 +171,9 @@ export const PROFILE = {
           },
           bullets: {
             pt: [
-              "Dono do backend ponta a ponta para promo countdown timer no seletor de produtos, promoções e mensagens de segurança na home focadas em ativação de passageiros.",
               "Um dos primeiros engenheiros a rodar experimentos guiados por IA, construindo o ferramental completo (prompts, decks de análise automatizados, dashboards-as-code de 30+ métricas e AI skills para os reviews semanais de liderança).",
             ],
             en: [
-              "Owned the backend end-to-end for the promo countdown timer on the product selector, plus home-screen promos and safety messaging to activate riders.",
               "One of the first engineers to run AI-driven experiments, building the tooling for prompts, auto-generated readout decks, dashboards-as-code covering 30+ rider metrics, and team AI skills used in weekly leadership growth reviews.",
             ],
           },
@@ -192,9 +190,13 @@ export const PROFILE = {
           bullets: {
             pt: [
               "Projetou e lançou globalmente a plataforma que alerta passageiros quando o motorista está atrasado ou sem progresso (~5M de alertas/dia), reduzindo cancelamentos em 0,38% e adicionando ~$200M/ano em Gross Bookings (+0,22% Mobility GB).",
+              "Trabalhou com Kafka em um pico de 400 mil QPS e com Apache Flink.",
+              "Manteve um time de plataforma e produto dentro da Uber.",
             ],
             en: [
               "Designed and launched globally a platform that alerts riders when their driver is running late or not making progress (~5M alerts/day), cutting cancellations by 0.38% and adding ~$200M/year in gross bookings (+0.22% Mobility GB).",
+              "Worked with Kafka at a peak of 400k QPS and with Apache Flink.",
+              "Kept a platform and product team running inside Uber.",
             ],
           },
         },
