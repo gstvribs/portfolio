@@ -12,6 +12,7 @@ import {
   Share2,
 } from "lucide-react";
 import type { BlogPost } from "@/lib/posts";
+import { PROFILE } from "@/lib/profile";
 import { usePreferences } from "./PreferencesProvider";
 import { GitHubIcon, LinkedInIcon, XIcon } from "./Navbar";
 
@@ -188,7 +189,7 @@ export function BlogPostClient({
                   Gustavo Miranda
                 </div>
                 <div className="text-xs font-mono-code text-[var(--text-muted)]">
-                  Software Engineer @ Uber • @gstvribs
+                  {PROFILE.role[lang]} • {PROFILE.handle}
                 </div>
               </div>
             </div>
@@ -229,7 +230,7 @@ export function BlogPostClient({
                       Gustavo Miranda
                     </h3>
                     <p className="text-xs font-mono-code text-violet-400">
-                      Software Engineer @ Uber • ex @CI&amp;T • @gstvribs
+                      {PROFILE.role[lang]} • {PROFILE.previousBadge} • {PROFILE.handle}
                     </p>
                     <p className="text-xs text-[var(--text-secondary)] mt-1">
                       Global-Scale Software Engineering &amp; Platform Architecture

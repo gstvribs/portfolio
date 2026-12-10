@@ -1,6 +1,6 @@
 # Gustavo Miranda (`@gstvribs`) — Personal Portfolio & Blog
 
-Portfólio pessoal, hub de engenharia e motor de blog em Markdown de **Gustavo Miranda** — **Software Engineer @ Uber**.
+Portfólio pessoal, hub de engenharia e motor de blog em Markdown de **Gustavo Miranda**, **Principal Software Engineer @ CI&T**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-@gstvribs-181717?style=flat-square&logo=github)](https://github.com/gstvribs)
 [![X (Twitter)](https://img.shields.io/badge/X-@gstvribs-000000?style=flat-square&logo=x)](https://x.com/gstvribs)

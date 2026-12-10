@@ -12,6 +12,7 @@ import {
   Terminal,
 } from "lucide-react";
 import { usePreferences } from "./PreferencesProvider";
+import { PROFILE } from "@/lib/profile";
 
 export function XIcon({ className = "w-4 h-4" }: { className?: string }) {
   return (
@@ -105,7 +106,7 @@ export function Navbar() {
             />
             <span
               className="absolute -bottom-0.5 -right-0.5 w-2.5 h-2.5 rounded-full bg-violet-500 ring-2 ring-[var(--bg-primary)]"
-              title="Software Engineer @ Uber"
+              title={PROFILE.role[lang]}
             />
           </div>
           <span className="font-mono-code text-xs font-medium tracking-tight text-[var(--text-secondary)] group-hover:text-[var(--text-primary)] transition-colors whitespace-nowrap">

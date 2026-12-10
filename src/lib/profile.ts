@@ -24,9 +24,9 @@ export interface ExperienceItem {
   companyUrl: string;
   role: { pt: string; en: string };
   period: { pt: string; en: string };
-  summary: { pt: string; en: string };
+  summary?: { pt: string; en: string };
   subRoles?: ExperienceSubRole[];
-  stack: string[];
+  stack?: string[];
 }
 
 export interface ProjectLink {
@@ -56,6 +56,8 @@ export interface TalkAndMediaItem {
   secondaryLabel?: { pt: string; en: string };
 }
 
+const currentRole = "Principal Software Engineer";
+
 export const PROFILE = {
   name: "Gustavo Miranda",
   shortName: "Gustavo Miranda",
@@ -64,18 +66,18 @@ export const PROFILE = {
   location: "São Paulo, Brasil",
   email: "gu_ribeiro@live.com",
   role: {
-    pt: "Backend Engineer @ Uber",
-    en: "Backend Engineer @ Uber",
+    pt: `${currentRole} @ CI&T`,
+    en: `${currentRole} @ CI&T`,
   },
-  previousBadge: "ex @CI&T",
+  previousBadge: "ex-Uber",
   bio: {
     pt: [
-      "Backend Engineer na Uber em São Paulo, atuando no time de Rider Growth para ativar usuários até a primeira viagem. Gosto de liderar features de ponta a ponta: do design doc e arquitetura backend ao experimento A/B e dashboards de impacto, além de criar ferramentas internas e AI skills usadas semanalmente pelo time e liderança.",
-      "Antes da Uber (ex @CI&T), entreguei projetos críticos para empresas como Google, Grupo Boticário, Bradesco e Mitsui, e atuei como especialista em Design Systems e monorepos.",
+      "Voltei à CI&T como Principal Software Engineer. Na Uber, trabalhei no backend de Rider Growth para ajudar passageiros a fazer a primeira viagem. Liderei entregas do design doc à análise dos experimentos A/B e criei ferramentas internas e skills de IA usadas semanalmente pelo time e pela liderança.",
+      "Na minha primeira passagem pela CI&T, entreguei projetos para Google, Grupo Boticário, Bradesco e Mitsui e atuei como especialista em Design Systems e monorepos.",
     ],
     en: [
-      "Backend Engineer at Uber in São Paulo working on Rider Growth, helping activate riders and get them to their first trip. I like owning features end-to-end: from the design doc and backend to the experiment and metrics dashboards, while building internal tools and AI skills used weekly by my team and leadership.",
-      "Prior to Uber (ex @CI&T), I delivered critical projects for Google, Grupo Boticário, Bradesco, and Mitsui, and worked as a specialist in Design Systems and monorepos.",
+      "I returned to CI&T as a Principal Software Engineer. At Uber, I worked on the Rider Growth backend to help riders get to their first trip. I took features from design docs through A/B testing and built internal tools and AI skills my team and leadership used every week.",
+      "During my first stint at CI&T, I delivered projects for Google, Grupo Boticário, Bradesco, and Mitsui and specialized in design systems and monorepos.",
     ],
   },
   clients: [
@@ -113,15 +115,27 @@ export const PROFILE = {
   ] as SocialLink[],
   experiences: [
     {
+      company: "CI&T",
+      companyUrl: "https://ciandt.com",
+      role: {
+        pt: `${currentRole} · Remoto`,
+        en: `${currentRole} · Remote`,
+      },
+      period: {
+        pt: "Nov 2026 – Atual",
+        en: "Nov 2026 – Present",
+      },
+    },
+    {
       company: "Uber",
       companyUrl: "https://www.uber.com",
       role: {
-        pt: "Backend Engineer · São Paulo",
-        en: "Backend Engineer · São Paulo",
+        pt: "Software Engineer · São Paulo",
+        en: "Software Engineer · São Paulo",
       },
       period: {
-        pt: "Mar 2025 – Atual",
-        en: "Mar 2025 – Present",
+        pt: "Mar 2025 – Nov 2026",
+        en: "Mar 2025 – Nov 2026",
       },
       summary: {
         pt: "Liderança de features ponta a ponta (design doc, backend, experimentação A/B e observabilidade), ferramentas de dados/dashboards-as-code e automações com IA.",
@@ -134,8 +148,8 @@ export const PROFILE = {
             en: "Rider Growth Americas · Rider Activation",
           },
           period: {
-            pt: "Jan 2026 – Atual",
-            en: "Jan 2026 – Present",
+            pt: "Jan 2026 – Nov 2026",
+            en: "Jan 2026 – Nov 2026",
           },
           bullets: {
             pt: [
@@ -183,8 +197,8 @@ export const PROFILE = {
       company: "CI&T",
       companyUrl: "https://ciandt.com",
       role: {
-        pt: "Software Engineer / Tech Lead (ex @CI&T)",
-        en: "Software Engineer / Tech Lead (ex @CI&T)",
+        pt: "Software Engineer / Tech Lead",
+        en: "Software Engineer / Tech Lead",
       },
       period: {
         pt: "Anterior",

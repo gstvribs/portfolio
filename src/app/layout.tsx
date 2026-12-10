@@ -10,6 +10,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { CommandPalette } from "@/components/CommandPalette";
 import { getAllPosts } from "@/lib/posts";
+import { PROFILE } from "@/lib/profile";
 
 const sans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -30,17 +31,18 @@ const mono = JetBrains_Mono({
   weight: ["400", "500"],
 });
 
+const profileTitle = `${PROFILE.name} (${PROFILE.handle}) | ${PROFILE.role.en}`;
+
 export const metadata: Metadata = {
   title: {
-    default: "Gustavo Miranda (@gstvribs) — Software Engineer @ Uber",
+    default: profileTitle,
     template: "%s | Gustavo Miranda (@gstvribs)",
   },
-  description:
-    "Personal portfolio, engineering architecture hub, talks, and blog of Gustavo Miranda (@gstvribs) — Software Engineer at Uber (ex @CI&T).",
+  description: `Personal portfolio, engineering architecture hub, talks, and blog of ${PROFILE.name} (${PROFILE.handle}), ${PROFILE.role.en} (${PROFILE.previousBadge}).`,
   keywords: [
     "Gustavo Miranda",
     "gstvribs",
-    "Software Engineer Uber",
+    PROFILE.role.en,
     "Distributed Systems",
     "Platform Architecture",
     "Frontend Architecture",
@@ -49,7 +51,7 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Gustavo Miranda", url: "https://github.com/gstvribs" }],
   openGraph: {
-    title: "Gustavo Miranda (@gstvribs) — Software Engineer @ Uber",
+    title: profileTitle,
     description:
       "Global-scale software engineering, distributed systems, platform architecture, talks, and technical writing.",
     type: "website",
@@ -58,7 +60,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     creator: "@gstvribs",
-    title: "Gustavo Miranda (@gstvribs) — Software Engineer @ Uber",
+    title: profileTitle,
     description:
       "Global-scale software engineering, distributed systems, platform architecture, talks, and technical writing.",
   },
