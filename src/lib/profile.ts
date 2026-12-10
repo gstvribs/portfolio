@@ -189,14 +189,12 @@ export const PROFILE = {
           },
           bullets: {
             pt: [
-              "Projetou e lançou globalmente a plataforma que alerta passageiros quando o motorista está atrasado ou sem progresso (~5M de alertas/dia), reduzindo cancelamentos em 0,38% e adicionando ~$200M/ano em Gross Bookings (+0,22% Mobility GB).",
-              "Trabalhou com Kafka em um pico de 400 mil QPS e com Apache Flink.",
-              "Manteve um time de plataforma e produto dentro da Uber.",
+              "Projetou e lançou globalmente a plataforma que alerta passageiros quando o motorista está atrasado ou sem progresso (~5M de alertas/dia), com Kafka em um pico de 400 mil QPS e Apache Flink, reduzindo cancelamentos em 0,38% e adicionando ~$200M/ano em Gross Bookings (+0,22% Mobility GB).",
+              "Fez parte de um time que conduzia reviews de múltiplos times e criou ferramentas de apoio para esses reviews.",
             ],
             en: [
-              "Designed and launched globally a platform that alerts riders when their driver is running late or not making progress (~5M alerts/day), cutting cancellations by 0.38% and adding ~$200M/year in gross bookings (+0.22% Mobility GB).",
-              "Worked with Kafka at a peak of 400k QPS and with Apache Flink.",
-              "Kept a platform and product team running inside Uber.",
+              "Designed and launched globally a platform that alerts riders when their driver is running late or not making progress (~5M alerts/day), using Kafka at a peak of 400k QPS and Apache Flink, cutting cancellations by 0.38% and adding ~$200M/year in gross bookings (+0.22% Mobility GB).",
+              "Was part of a team that ran reviews across multiple teams and built the support tools for those reviews.",
             ],
           },
         },
