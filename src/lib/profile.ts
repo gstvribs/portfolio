@@ -72,11 +72,11 @@ export const PROFILE = {
   previousBadge: "ex-Uber",
   bio: {
     pt: [
-      "Na Uber, trabalhei no backend de Rider Growth para ajudar passageiros a fazer a primeira viagem. Liderei entregas do design doc à análise dos experimentos A/B e criei ferramentas internas e skills de IA usadas semanalmente pelo time e pela liderança.",
+      "Na Uber, trabalhei no backend de Trip Experience e Rider Growth, com foco na experiência da viagem e na primeira corrida de novos passageiros. Meu último time foi Rider Growth E2R & 3P Experiences, com trabalho em web, na conversão do Uber Eats para corridas e em plataformas parceiras como iFood e Grab.",
       "Entreguei projetos para Google, Grupo Boticário, Bradesco e Mitsui e atuei como especialista em Design Systems e monorepos.",
     ],
     en: [
-      "At Uber, I worked on the Rider Growth backend to help riders get to their first trip. I took features from design docs through A/B testing and built internal tools and AI skills my team and leadership used every week.",
+      "At Uber, I worked on the backend for Trip Experience and Rider Growth, improving the trip experience and helping new riders take their first trip. My last team was Rider Growth E2R & 3P Experiences, where I worked on web, Eats-to-Rides conversion, and partner platforms such as iFood and Grab.",
       "I delivered projects for Google, Grupo Boticário, Bradesco, and Mitsui and specialized in design systems and monorepos.",
     ],
   },
@@ -144,12 +144,30 @@ export const PROFILE = {
       subRoles: [
         {
           team: {
+            pt: "Rider Growth · E2R & 3P Experiences",
+            en: "Rider Growth · E2R & 3P Experiences",
+          },
+          period: {
+            pt: "Último time na Uber",
+            en: "Last team at Uber",
+          },
+          bullets: {
+            pt: [
+              "Trabalhou em experiências de corrida na web, na conversão de usuários do Uber Eats para corridas (Eats to Rides) e em plataformas parceiras, como Uber no iFood e Grab.",
+            ],
+            en: [
+              "Worked on rides experiences on the web, Eats to Rides conversion, and rides on partner platforms such as iFood and Grab.",
+            ],
+          },
+        },
+        {
+          team: {
             pt: "Rider Growth Americas · Rider Activation",
             en: "Rider Growth Americas · Rider Activation",
           },
           period: {
-            pt: "Jan 2026 – Nov 2026",
-            en: "Jan 2026 – Nov 2026",
+            pt: "Início em jan 2026",
+            en: "Started Jan 2026",
           },
           bullets: {
             pt: [
