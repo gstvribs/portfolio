@@ -1,5 +1,5 @@
 ---
-title: "Eu quase não abro mais a IDE. O que aconteceu?"
+title: "Faz 2 anos que não abro mais minha IDE, o que aconteceu?"
 date: "2026-12-10"
 excerpt: "Nas últimas quatro semanas eu li post de IA até cansar. O fluxo que eu uso é OpenBot na gestão, T3 Code no código, e merge só com o meu ok."
 excerptEn: "For the last four weeks I read AI posts until I was tired of them. The flow I use is OpenBot for management, T3 Code for the code, and a merge only with my ok."
@@ -10,6 +10,8 @@ featured: false
 ---
 
 ![Topologia atual: OpenBot na gestão, T3 Code no código, merge com o ok do Gustavo](/covers/topologia-bots.png)
+
+Faz 2 anos que eu não abro mais a minha IDE.
 
 A objeção que me mandam é direta: "Ah Gustavo, mas eu curto IDEs ficar olhando código. Essa realidade só serve pra projetos pequenos."
 
