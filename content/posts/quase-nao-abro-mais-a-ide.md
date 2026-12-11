@@ -1,5 +1,6 @@
 ---
 title: "Faz 2 anos que não abro mais minha IDE, o que aconteceu?"
+titleEn: "I have not opened my IDE in 2 years, what happened?"
 date: "2026-12-10"
 excerpt: "Faz 2 anos que eu não abro mais a minha IDE. O fluxo de hoje é OpenBot na gestão, T3 Code no código, e merge só com o meu ok."
 excerptEn: "I have not opened my IDE for 2 years. The flow I use is OpenBot for management, T3 Code for the code, and a merge only with my ok."

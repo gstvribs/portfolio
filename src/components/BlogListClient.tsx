@@ -52,6 +52,7 @@ export function BlogListClient({
       const matchesQuery =
         !q ||
         post.title.toLowerCase().includes(q) ||
+        (post.titleEn || "").toLowerCase().includes(q) ||
         post.excerpt.toLowerCase().includes(q) ||
         post.excerptEn.toLowerCase().includes(q) ||
         post.tags.some((t) => t.toLowerCase().includes(q));
@@ -219,7 +220,7 @@ export function BlogListClient({
 
                   <Link href={`/blog/${post.slug}`} className="block">
                     <h2 className="text-xl sm:text-2xl font-bold text-[var(--text-primary)] group-hover:text-violet-400 transition-colors leading-snug">
-                      {post.title}
+                      {lang === "en" && post.titleEn ? post.titleEn : post.title}
                     </h2>
                   </Link>
 

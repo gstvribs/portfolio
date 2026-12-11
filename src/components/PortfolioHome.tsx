@@ -382,7 +382,7 @@ export function PortfolioHome({
               className="py-3.5 flex flex-col sm:flex-row sm:items-baseline justify-between gap-1 sm:gap-4 group"
             >
               <span className="text-sm font-medium text-[var(--text-primary)] group-hover:text-violet-400 transition-colors">
-                {post.title}
+                {lang === "en" && post.titleEn ? post.titleEn : post.title}
               </span>
               <span className="text-xs font-mono-code text-[var(--text-muted)] shrink-0">
                 {post.date} · {post.readingTime}

@@ -61,6 +61,12 @@ export function BlogPostClient({
   }, [serverPost, slug, customPosts]);
 
   useEffect(() => {
+    if (!post) return;
+    const title = lang === "en" && post.titleEn ? post.titleEn : post.title;
+    document.title = `${title} | Gustavo Miranda (@gstvribs)`;
+  }, [lang, post]);
+
+  useEffect(() => {
     const onScroll = () => {
       const total =
         document.documentElement.scrollHeight -
@@ -104,7 +110,13 @@ export function BlogPostClient({
     );
   }
 
-  const shareText = encodeURIComponent(`${post.title} — by @gstvribs`);
+  const showEn = lang === "en" && Boolean(post.htmlEn);
+  const displayTitle = showEn && post.titleEn ? post.titleEn : post.title;
+  const displayExcerpt =
+    lang === "pt" ? post.excerpt : post.excerptEn || post.excerpt;
+  const displayHtml = showEn && post.htmlEn ? post.htmlEn : post.html;
+  const displayToc = showEn && post.tocEn?.length ? post.tocEn : post.toc;
+  const shareText = encodeURIComponent(`${displayTitle} - by @gstvribs`);
 
   return (
     <>
@@ -169,11 +181,11 @@ export function BlogPostClient({
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-[var(--text-primary)] leading-[1.15]">
-            {post.title}
+            {displayTitle}
           </h1>
 
           <p className="text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed">
-            {lang === "pt" ? post.excerpt : post.excerptEn || post.excerpt}
+            {displayExcerpt}
           </p>
 
           <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
@@ -213,7 +225,7 @@ export function BlogPostClient({
           <div className="lg:col-span-8">
             <div
               className="article-prose"
-              dangerouslySetInnerHTML={{ __html: post.html }}
+              dangerouslySetInnerHTML={{ __html: displayHtml }}
             />
 
             {/* Bottom Author & Share Card */}
@@ -288,7 +300,7 @@ export function BlogPostClient({
           {/* Sticky Table of Contents Sidebar */}
           <aside className="lg:col-span-4">
             <div className="sticky top-24 space-y-6">
-              {post.toc.length > 0 && (
+              {displayToc.length > 0 && (
                 <div className="surface-card rounded-2xl p-5 space-y-3">
                   <div className="flex items-center gap-2 text-xs font-mono-code uppercase tracking-wider text-violet-400">
                     <List className="w-3.5 h-3.5" />
@@ -297,7 +309,7 @@ export function BlogPostClient({
                     </span>
                   </div>
                   <nav className="space-y-1.5 text-xs">
-                    {post.toc.map((heading) => (
+                    {displayToc.map((heading) => (
                       <a
                         key={heading.id}
                         href={`#${heading.id}`}

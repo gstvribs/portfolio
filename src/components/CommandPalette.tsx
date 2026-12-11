@@ -181,7 +181,7 @@ export function CommandPalette({ posts }: { posts: BlogPostMeta[] }) {
     {
       category: lang === "pt" ? "Artigos Publicados" : "Published Articles",
       items: mergedPosts.map((p) => ({
-        label: p.title,
+        label: lang === "en" && p.titleEn ? p.titleEn : p.title,
         hint: p.readingTime,
         icon: <BookOpen className="w-4 h-4 text-violet-400/80" />,
         onSelect: () => {

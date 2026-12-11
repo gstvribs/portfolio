@@ -12,6 +12,7 @@ export interface TocItem {
 export interface BlogPostMeta {
   slug: string;
   title: string;
+  titleEn?: string;
   date: string;
   excerpt: string;
   excerptEn: string;
@@ -26,6 +27,9 @@ export interface BlogPost extends BlogPostMeta {
   content: string;
   html: string;
   toc: TocItem[];
+  contentEn?: string;
+  htmlEn?: string;
+  tocEn?: TocItem[];
 }
 
 const POSTS_DIR = path.join(process.cwd(), "content", "posts");
@@ -72,7 +76,10 @@ export function getAllPosts(): BlogPostMeta[] {
 
   const files = fs
     .readdirSync(POSTS_DIR)
-    .filter((f) => f.endsWith(".md") || f.endsWith(".mdx"));
+    .filter(
+      (f) =>
+        (f.endsWith(".md") || f.endsWith(".mdx")) && !f.endsWith(".en.md"),
+    );
 
   const posts: BlogPostMeta[] = files.map((fileName) => {
     const slug = fileName.replace(/\.mdx?$/, "");
@@ -86,6 +93,7 @@ export function getAllPosts(): BlogPostMeta[] {
     return {
       slug,
       title: String(data.title || slug),
+      titleEn: data.titleEn ? String(data.titleEn) : undefined,
       date: String(data.date || "2025-01-01"),
       excerpt: String(data.excerpt || ""),
       excerptEn: String(data.excerptEn || data.excerpt || ""),
@@ -115,12 +123,30 @@ export function getPostBySlug(slug: string): BlogPost | null {
   const { data, content } = matter(raw);
   const { html, toc } = renderMarkdownWithToc(content);
 
+  const enPath = path.join(POSTS_DIR, `${safeSlug}.en.md`);
+  let contentEn: string | undefined;
+  let htmlEn: string | undefined;
+  let tocEn: TocItem[] | undefined;
+  let titleEn = data.titleEn ? String(data.titleEn) : undefined;
+  if (fs.existsSync(enPath)) {
+    const enRaw = fs.readFileSync(enPath, "utf8");
+    const enParsed = matter(enRaw);
+    const rendered = renderMarkdownWithToc(enParsed.content);
+    contentEn = enParsed.content;
+    htmlEn = rendered.html;
+    tocEn = rendered.toc;
+    if (!titleEn && enParsed.data.title) {
+      titleEn = String(enParsed.data.title);
+    }
+  }
+
   const words = content.trim().split(/\s+/).length;
   const computedReadingTime = `${Math.max(2, Math.round(words / 190))} min read`;
 
   return {
     slug: safeSlug,
     title: String(data.title || safeSlug),
+    titleEn,
     date: String(data.date || "2025-01-01"),
     excerpt: String(data.excerpt || ""),
     excerptEn: String(data.excerptEn || data.excerpt || ""),
@@ -132,5 +158,8 @@ export function getPostBySlug(slug: string): BlogPost | null {
     content,
     html,
     toc,
+    contentEn,
+    htmlEn,
+    tocEn,
   };
 }
