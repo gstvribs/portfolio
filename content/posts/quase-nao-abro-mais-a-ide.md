@@ -4,7 +4,7 @@ date: "2026-12-10"
 excerpt: "Faz 2 anos que eu não abro mais a minha IDE. O fluxo de hoje é OpenBot na gestão, T3 Code no código, e merge só com o meu ok."
 excerptEn: "I have not opened my IDE for 2 years. The flow I use is OpenBot for management, T3 Code for the code, and a merge only with my ok."
 tags: ["ai", "agents", "workflow"]
-readingTime: "5 min read"
+readingTime: "7 min read"
 coverImage: "/covers/topologia-bots.png"
 featured: false
 ---
@@ -32,6 +32,14 @@ Em 8 de dezembro ela escreveu que o padrão é cobrado pela codebase. A conversa
 Em outubro ela publicou a ordem em que passa a confiar no agente. Primeiro a codebase: arquitetura, tipo, invariante, fronteira clara. O agente copia o caminho mais curto, então o caminho fácil tem que ser o certo. Depois lint, teste e CI. Texto, agents.md e skill ficam no que o código não consegue exigir, e em pouco volume. Review humano é o que menos escala. O esforço vai para o ambiente em que o agente acerta, não para ler cada PR. https://x.com/poteto/status/2111133080526495985
 
 O Gergely Orosz publicou em 25 de novembro a conversa com a Katelyn Lesse, da Anthropic, sobre a reescrita da API do Claude de Python para Rust. No relato dele, a estimativa dela é que os engenheiros olharam de perto cerca de 20% do código gerado. A frase: se o trabalho cabe numa verificação, não precisa olhar cada linha. O tamanho do time não mudou. Continua um time de umas 5 a 8 pessoas, porque o sistema ainda tem dono e ainda tem plantão. https://x.com/GergelyOrosz/status/2125652569779249416
+
+O Ronan Berder escreveu em 8 de dezembro que não entende ADR dentro do repositório. O agente já tem o código. Se a decisão foi estranha, uma linha no ARCHITECTURE.md basta. A lauren respondeu no fio para apagar o máximo de texto solto. https://x.com/hunvreus/status/2130297981928886638 Eu ainda tenho agents.md. Ele fica no que o lint não cobra.
+
+O Lucas Meijer publicou em 9 de dezembro o /lplan, como alternativa ao /grill-me. Entrevistar o agente até alinhar cansa. O /lplan entrega a recomendação como uma frase. Se você concorda, segue lendo. A razão e as alternativas ficam fechadas. Se discordar de um item, responde "3b": aceita o que veio antes, rejeita aquele, pede a outra alternativa, e o plano recomeça dali. https://x.com/lucasmeijer/status/2130680846738940320
+
+O kairo publicou em 10 de dezembro um relato da lauren. O agente escrevia um script de verificação, ele funcionava, e o próximo agente jogava fora e reconstruía do zero, cada um de um jeito. O conserto dela: tirar a parte mecânica da skill e colocar num script ou numa CLI. O julgamento fica com o agente. A checagem fica no script, igual em toda execução. https://x.com/kairobt/status/2131044797884334271
+
+A conta ClaudeDevs publicou em 9 de dezembro o número de dentro do Claude Code e dos apps. De junho a outubro eles fizeram merge de 7 vezes mais mudanças, e a taxa de revert caiu dois terços. O texto é sobre como eles decidem qual PR ainda precisa de review humano, medido contra um ano de incidentes e reverts. https://x.com/ClaudeDevs/status/2130803209757458886 https://claude.dev/blog/our-prs-doubled-every-45-days/
 
 ## Como eu uso o OpenBot
 
@@ -61,4 +69,10 @@ O dev implementa, testa e abre o PR no T3 Code. O OpenBot fica com a fila, o pap
 
 O dev resolve falha de verificação, conflito e comentário de review. Se a mudança mexe na tela, vem captura e vídeo no desktop e no celular. Em outubro a lauren escreveu que o agente precisa entregar um artefato mais fácil de revisar do que o PR inteiro, e que para interface esse artefato é captura ou vídeo. https://x.com/poteto/status/2109446769759392175 É o que eu peço.
 
-Eu olho a versão entregue. O merge na main é um pedido separado, depois desse ok. Ninguém faz merge na main por conta própria.
+Eu olho a versão entregue. O merge na main é um pedido separado, depois desse ok. Ninguém faz merge na main por conta própria. No número do ClaudeDevs, eles escolhem quais PRs ainda passam por um humano. No meu, todo merge na main passa por mim.
+
+## O comentário que fechou a semana
+
+O Bruno Orlandi republicou em 9 de dezembro um comentário do ConcerningThirst, com a frase "Verdades precisam ser ditas." https://x.com/BrOrlandi/status/2130802350457569605
+
+O comentário diz que quem ficou na profissão pelo motivo errado confundiu a aplicação de baixo nível com o trabalho. A frase: "Você é um engenheiro de software, você projeta software, você não é um macaco de código." Programar, no comentário, foi o jeito de fazer software até agora. Apareceu um jeito melhor. A comparação é com o minerador, que na conta dele não teve crise existencial quando a broca de mineração substituiu a picareta. A pergunta que ele faz: se você não estava escrevendo o próprio compilador, nem projetando CPU e GPU, por que irritar com um nível de abstração melhor no fluxo. O fechamento: ou empurre o limite do que dá para fazer com essas ferramentas, ou abra espaço para quem vai.
