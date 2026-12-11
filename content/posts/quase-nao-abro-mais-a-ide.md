@@ -1,5 +1,5 @@
 ---
-title: "Quase não abro mais a IDE"
+title: "Eu quase não abro mais a IDE. O que aconteceu?"
 date: "2026-12-10"
 excerpt: "Nas últimas quatro semanas eu li post de IA até cansar. O fluxo que eu uso é OpenBot na gestão, T3 Code no código, e merge só com o meu ok."
 excerptEn: "For the last four weeks I read AI posts until I was tired of them. The flow I use is OpenBot for management, T3 Code for the code, and a merge only with my ok."
