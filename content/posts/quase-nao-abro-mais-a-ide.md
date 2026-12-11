@@ -71,8 +71,6 @@ O dev resolve falha de verificação, conflito e comentário de review. Se a mud
 
 Eu olho a versão entregue. O merge na main é um pedido separado, depois desse ok. Ninguém faz merge na main por conta própria. No número do ClaudeDevs, eles escolhem quais PRs ainda passam por um humano. No meu, todo merge na main passa por mim.
 
-## O comentário que fechou a semana
+## A reflexão
 
-O Bruno Orlandi republicou em 9 de dezembro um comentário do ConcerningThirst, com a frase "Verdades precisam ser ditas." https://x.com/BrOrlandi/status/2130802350457569605
-
-O comentário diz que quem ficou na profissão pelo motivo errado confundiu a aplicação de baixo nível com o trabalho. A frase: "Você é um engenheiro de software, você projeta software, você não é um macaco de código." Programar, no comentário, foi o jeito de fazer software até agora. Apareceu um jeito melhor. A comparação é com o minerador, que na conta dele não teve crise existencial quando a broca de mineração substituiu a picareta. A pergunta que ele faz: se você não estava escrevendo o próprio compilador, nem projetando CPU e GPU, por que irritar com um nível de abstração melhor no fluxo. O fechamento: ou empurre o limite do que dá para fazer com essas ferramentas, ou abra espaço para quem vai.
+![Comentário do ConcerningThirst: engenheiro projeta software, não é um macaco de código](/posts/reflexao-ide.jpg)
