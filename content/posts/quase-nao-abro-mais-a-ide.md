@@ -5,8 +5,11 @@ excerpt: "Como eu uso o OpenBot para a gestão, o T3 Code para implementar, e po
 excerptEn: "How I use OpenBot to run the work, T3 Code to implement, and why a merge waits for my ok."
 tags: ["ai", "agents", "workflow"]
 readingTime: "3 min read"
+coverImage: "/covers/topologia-bots.png"
 featured: false
 ---
+
+![Topologia atual: OpenBot na gestão, T3 Code no código, merge com o ok do Gustavo](/covers/topologia-bots.png)
 
 A objeção que me mandam é direta: "Ah Gustavo, mas eu curto IDEs ficar olhando código. Essa realidade só serve pra projetos pequenos."
 
