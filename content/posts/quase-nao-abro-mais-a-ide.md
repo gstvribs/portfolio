@@ -1,8 +1,8 @@
 ---
 title: "Faz 2 anos que não abro mais minha IDE, o que aconteceu?"
 date: "2026-12-10"
-excerpt: "Nas últimas quatro semanas eu li post de IA até cansar. O fluxo que eu uso é OpenBot na gestão, T3 Code no código, e merge só com o meu ok."
-excerptEn: "For the last four weeks I read AI posts until I was tired of them. The flow I use is OpenBot for management, T3 Code for the code, and a merge only with my ok."
+excerpt: "Faz 2 anos que eu não abro mais a minha IDE. O fluxo de hoje é OpenBot na gestão, T3 Code no código, e merge só com o meu ok."
+excerptEn: "I have not opened my IDE for 2 years. The flow I use is OpenBot for management, T3 Code for the code, and a merge only with my ok."
 tags: ["ai", "agents", "workflow"]
 readingTime: "5 min read"
 coverImage: "/covers/topologia-bots.png"
@@ -11,17 +11,17 @@ featured: false
 
 ![Topologia atual: OpenBot na gestão, T3 Code no código, merge com o ok do Gustavo](/covers/topologia-bots.png)
 
-Faz 2 anos que eu não abro mais a minha IDE.
+Faz 2 anos que eu não abro mais a minha IDE. Quem escreve é o agente. Eu fico na stack, nas skills, no agents.md, no ticket e no ok antes do merge.
 
 A objeção que me mandam é direta: "Ah Gustavo, mas eu curto IDEs ficar olhando código. Essa realidade só serve pra projetos pequenos."
 
-Acredito que esse é o futuro da nossa profissão. Até pouco tempo atrás eu estava dentro de uma big tech de São Francisco, numa codebase de trilhões de linhas. Lá, pouco dev, ou quase nenhum, abre IDE. O tempo vai em configurar os agentes e garantir um resultado melhor. Na minha conta, uns 90%.
+Acredito que esse é o futuro da nossa profissão. Até pouco tempo atrás eu estava dentro de uma big tech de São Francisco, numa codebase de trilhões de linhas. Lá, pouco dev, ou quase nenhum, abre IDE. O tempo vai em configurar os agentes e garantir um resultado melhor. Na minha conta, uns 90%. O projeto não era pequeno.
 
-Eu olho código? Raramente. Com a stack definida, skills e um agents.md estruturado, eu confio mais num Opus 5.5 ou num GPT Sol codando do que em mim. Isso não era verdade até pouco tempo atrás. Modelos do Claude anteriores ao 5 saíam ruins. Com Argon 4 e Opus 5.5, passou a sair o que eu esperava.
+Eu olho código? Raramente. Com a stack definida, skills e um agents.md estruturado, eu confio mais num Opus 5.5 ou num GPT Sol codando do que em mim. Isso não era verdade até pouco tempo atrás. Modelos do Claude anteriores ao 5 saíam ruins. Com Argon 4 e Opus 5.5, passou a sair o que eu esperava. Os 2 anos sem IDE e essa confiança não são a mesma data.
+
+Nas últimas quatro semanas eu fiquei muito focado em posts de IA. O lado de dentro eu já tinha visto, em São Francisco. O que eu vi lendo é que a revolução de verdade estava acontecendo fora das grandes organizações: gente montando papel escrito, ticket, agente no código, e uma pessoa no merge. Com o tempo, isso passa a ser a realidade delas também.
 
 ## O que eu vi nas últimas quatro semanas
-
-Nas últimas quatro semanas eu fiquei muito focado em posts de IA. O que eu vi é que a revolução de verdade estava acontecendo fora das grandes organizações. Com o tempo, isso passa a ser a realidade delas. O lado de dentro eu já tinha visto, em São Francisco. O que mudou foi ver gente de fora montar o fluxo inteiro: papel escrito, ticket, agente no código, e uma pessoa no merge.
 
 A lauren (@poteto) está do lado de dentro e publicou, em 9 de dezembro, um desenho de para onde o trabalho do engenheiro vai. Embaixo, no mesmo bloco, product engineer e consumer with taste. A nota dela: qualquer um constrói, então os dois se misturam. Em cima, framework author, library maintainer e language designer. A nota: o engenheiro sobe para ter mais impacto. No texto do post, a linguagem que você escolhe é uma forma de harness do agente. https://x.com/poteto/status/2130810986537885779
 
