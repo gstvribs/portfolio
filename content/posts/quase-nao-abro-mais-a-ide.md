@@ -16,11 +16,9 @@ Faz 2 anos que eu não abro mais a minha IDE. Quem escreve meu código são meus
 
 A objeção que me falam é direta: "Ah Gustavo, mas eu curto IDEs ficar olhando código, não confio nesses agentes. Essa realidade só serve pra projetos pequenos."
 
-Eu também pensava assim. Depois de uma imersão de 4 semanas, e de mudar o workflow, eu acredito que esse é o futuro da nossa profissão. Na big tech de São Francisco, numa codebase de trilhões de linhas, eu pouco abri a IDE. O tempo vai em configurar os agentes e garantir um resultado melhor. Ignorar isso é ignorar a realidade.
+Eu também pensava assim. Depois de uma imersão de 4 semanas, e de mudar o workflow, eu acredito que esse é o futuro da nossa profissão. Desde uma big tech de São Francisco ou numa codebase de trilhões de linhas, eu pouco abri a IDE. O tempo vai em configurar os agentes e garantir um resultado melhor. Ignorar essa mudança é ignorar a realidade.
 
-Eu olho código? Raramente. A Kelly Vaughn publicou em 9 de dezembro um plano para confiar em auto-approve de PR por padrão, com guarda e padrão de contribuição. Área de risco alto continua com review humano. Um ano atrás ela chamaria a própria proposta de insanidade. Hoje o ritmo é outro. https://x.com/kvlly/status/2130644158721274169 Com a stack de testes definida e testada, skills e um agents.md estruturado, eu confio mais num Opus 5.5 ou num GPT Sol codando do que em mim. Isso não era verdade até pouco tempo atrás. Modelos do Claude anteriores ao 5 saíam ruins. Há tempos eu imaginaria essa proposta como uma insanidade. Hoje estamos nesse passo.
-
-Nas últimas quatro semanas passei muito tempo focado em me modernizar em IA. O que eu vi lendo é que a revolução de verdade estava acontecendo fora das grandes organizações.
+Eu olho código? Raramente. A Kelly Vaughn publicou em 9 de dezembro um plano para confiar em auto-approve de PR por padrão, com guarda e padrão de contribuição. Área de risco alto continua com review humano. Um ano atrás ela chamaria a própria proposta de insanidade. Hoje o ritmo é outro. https://x.com/kvlly/status/2130644158721274169 com uma stack de testes bem definida e testada, skills e um agents.md estruturado, eu confio mais num Opus 5.5 do que em mim. Isso não era verdade até pouco tempo atrás. Há tempos eu imaginaria essa proposta como uma insanidade. Hoje estamos nessa transição.
 
 ## O que eu vi nas últimas quatro semanas
 
@@ -34,15 +32,15 @@ O Gergely Orosz publicou em 25 de novembro a conversa com a Katelyn Lesse, da An
 
 A conta ClaudeDevs publicou em 9 de dezembro o número de dentro do Claude Code e dos apps. De junho a outubro eles fizeram merge de 7 vezes mais mudanças, e a taxa de revert caiu dois terços. O texto é sobre como eles decidem qual PR ainda precisa de review humano, medido contra um ano de incidentes e reverts. https://x.com/ClaudeDevs/status/2130803209757458886 https://claude.dev/blog/our-prs-doubled-every-45-days/
 
-## Minha jornada migrando pro OpenBot
+## E o meu setup local? minha jornada migrando pro OpenBot
 
 O OpenBot é a gestão. Cada agente tem um papel escrito, e o trabalho entra por ticket.
 
 Do meu lado ficam três. O CEO segura a direção. O CTO é dono dos repositórios e mantém a casa em ordem. O CFO cuida do meu pessoal, separado do código.
 
-Num produto, o time tem cinco papéis.
+Num produto, o time tem diferentes papéis.
 
-O lead é dono do resultado. Não é ele quem abre o PR.
+O lead é dono do resultado, ele gere os outros agentes.
 
 O PM deixa o ticket pronto no Linear, com critério de aceite e um PRD definido.
 
@@ -50,22 +48,23 @@ O dev pega o ticket de maior prioridade na coluna Todo, confirma o critério e m
 
 O QA testa o fluxo, reproduz a falha, revisa o PR e confere as verificações automáticas. Quando está pronto para merge, avisa no canal. O merge espera o meu ok.
 
-O social media cuida e publica no Instagram e no X quando a versão está no ar.
-
 ## De Grokbot para o T3
 
 A topologia começou no Grokbot. Depois foi para o T3. Hoje a gestão está no OpenBot, e a implementação continua no T3 Code.
+O dev implementa, testa e abre o PR no T3 Code. O OpenBot fica com a fila, o papel de cada um, e o que volta para mim. T3 e OpenBot gerem minhas liçencas
 
-O dev implementa, testa e abre o PR no T3 Code. O OpenBot fica com a fila, o papel de cada um, e o que volta para mim.
+E já meu setup corporativo? Esse já não posso compartilhar rs
 
 ## Review e merge
 
-O dev resolve falha de verificação, conflito e comentário de review. Se a mudança mexe na tela, vem captura e vídeo no desktop e no celular. Em outubro a lauren escreveu que o agente precisa entregar um artefato mais fácil de revisar do que o PR inteiro, e que para interface esse artefato é captura ou vídeo. https://x.com/poteto/status/2109446769759392175 É o que eu peço.
+O dev resolve falha de verificação, conflito e comentário de review. Se a mudança mexe na tela, vem captura e vídeo no desktop e no celular. Se for app nativo, roda em MTFs na Cloud.
+
+Em outubro a lauren escreveu que o agente precisa entregar um artefato mais fácil de revisar do que o PR inteiro, e que para interface esse artefato é captura ou vídeo. https://x.com/poteto/status/2109446769759392175 É o que eu peço.
 
 Eu olho a versão entregue. O merge na main é um pedido separado, depois desse meu ok. Ninguém faz merge na main por conta própria.
 
 ## Uma reflexão final
 
-![Comentário do ConcerningThirst: engenheiro projeta software, não é um macaco de código](/posts/reflexao-ide.jpg)
+Precisamos admitir que a realidade mudou. Hoje eu me vejo muito mais feliz, podendo criar aquilo que talvez eu não priorizaria. É preciso cuidado com o context switching, pela sua mente. De resto, aproveite esses dias. "What a time to be a coder", by @mjackson. https://x.com/mjackson/status/2131046148227940675
 
-Precisamos admitir que a realidade mudou. Hoje eu me vejo muito mais feliz, podendo criar aquilo que talvez eu não priorizaria. É preciso cuidado com o context switching, pela sua mente. De resto, aproveite esses dias. "What a time to be a coder", do @mjackson. https://x.com/mjackson/status/2131046148227940675
+![Comentário do ConcerningThirst: engenheiro projeta software, não é um macaco de código](/posts/reflexao-ide.jpg)
